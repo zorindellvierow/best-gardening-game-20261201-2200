@@ -1,0 +1,7 @@
+kit/
+comp.json
+PROGRESS.md
+muse-usage.jsonl
+out/
+verify-*.mjs
+*.tar.gz
